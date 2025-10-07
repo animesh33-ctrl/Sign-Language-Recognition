@@ -4,5 +4,6 @@ asl_dataset2
 Papers
 images
 Metrics
-# CheckPoints
+CheckPoints
 yolov8n.pt
+__pycache__
